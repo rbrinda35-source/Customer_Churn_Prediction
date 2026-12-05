@@ -43,3 +43,6 @@ streamlit run app.py
 
 ## Project Status
 Completed initial model development and interactive prediction application. 
+
+## Streamlit app available at:
+https://customerchurnprediction-4dckprvhg2ynyyncnhak9y.streamlit.app/
